@@ -1,7 +1,7 @@
 from google import genai
 import json
 
-client = genai.Client(api_key="AIzaSyCM-6wG3VzJbtrW9L1ugW3yG-7Hk13YLQU")
+client = genai.Client(api_key="api_key")
 
 try: 
     with open("tasks.json", "r") as f:
